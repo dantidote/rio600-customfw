@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Device-specific inputs — NOT distributed (see docs/EXTRACTING.md). Supply locally.
+data/*.bin
+data/*.lok
+!data/README.md
+
+# Build outputs (rebuild with tools/build_custom.py)
+tools/custom_v156.lok
+/tmp/
+
+# The recovered private key must be supplied via RIO600_DSA_X, never committed loose
+*.key
+secret*
